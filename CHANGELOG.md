@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Pin patched `cross-spawn`, `toml`, `zod` and `effect` releases through npm
+  overrides to clear the open advisories, and add a CI workflow that runs the
+  typecheck and the test suite.
 - Replace the architecture/fleet split with fleets and shared lines. A fleet
   (`fleets/<id>/fleet.json`) owns agent topology, prompts, and context-memory
   bindings; a line (`lines/<id>.json`) is a named primary-plus-fallbacks chain
